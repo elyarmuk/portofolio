@@ -41,7 +41,7 @@ export default function HomePage() {
             <Reveal>
               <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 font-mono text-xs text-muted">
                 <span className="h-1.5 w-1.5 rounded-full bg-success" aria-hidden />
-                Available for engineering &amp; architecture roles
+                Available for software engineering roles
               </p>
             </Reveal>
             <Reveal delay={0.05}>

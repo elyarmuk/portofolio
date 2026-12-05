@@ -68,6 +68,7 @@ export const experiences: Experience[] = [
           "Java and Spring Boot service development",
           "REST API design and implementation",
           "Microservice enhancements and system integration",
+          "Built and tested services for small-business credit decisioning — instant decisions for lower-exposure requests, with a documentation workflow above the threshold",
         ],
       },
       {
@@ -94,6 +95,7 @@ export const experiences: Experience[] = [
           "Automated testing with JUnit and Mockito",
           "SonarQube quality improvements",
           "Performance testing practices",
+          "Verify every story against its full acceptance criteria and test results — not just a successful response — before closing",
         ],
       },
       {

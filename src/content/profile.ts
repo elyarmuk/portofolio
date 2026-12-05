@@ -129,7 +129,7 @@ export const profile = {
 
   contactCta: {
     heading: "Let's Build Something Valuable",
-    body: "I'm open to software engineering opportunities, architecture-focused roles, technical collaboration, consulting discussions, and conversations about building scalable digital products.",
+    body: "I'm open to software engineering opportunities, technical collaboration, consulting discussions, and conversations about building scalable digital products.",
   },
 } as const;
 
