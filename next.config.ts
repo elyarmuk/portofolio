@@ -49,6 +49,13 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  experimental: {
+    // Hostinger's build sandbox refuses loopback TCP connections, which breaks
+    // Turbopack's default child-process plugin runtime (PostCSS for
+    // globals.css fails with ECONNREFUSED 127.0.0.1). Worker threads avoid the
+    // socket round-trip entirely.
+    turbopackPluginRuntimeStrategy: "workerThreads",
+  },
   async headers() {
     return [
       {
