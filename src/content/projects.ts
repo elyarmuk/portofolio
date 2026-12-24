@@ -86,6 +86,144 @@ export type Project = {
 /** Full catalog including projects hidden until public release. */
 const allProjects: Project[] = [
   {
+    slug: "nour-al-haq",
+    name: "NOUR-Al-HAQ (نور الحق)",
+    category: "Islamic Mobile Application",
+    tags: ["Mobile", "Full Stack", "Cloud", "DevOps"],
+    summary:
+      "A cross-platform Islamic lifestyle application built with Flutter and Supabase, featuring intelligent prayer scheduling, customizable Adhan notifications, Quran and Hadith exploration, Qibla navigation, live broadcasts, and spiritual progress tracking. Designed with bilingual accessibility, offline functionality, encrypted storage, and automated deployment pipelines.",
+    description:
+      "Designed and developed a bilingual Islamic mobile application that brings prayer tracking, Quran reading, Islamic education, and spiritual development into a unified experience. The application supports English and Arabic with responsive layouts, offline functionality, and personalized religious reminders.",
+    status: "iOS & Android",
+    technologies: [
+      "Flutter",
+      "Dart",
+      "Supabase",
+      "PostgreSQL",
+      "REST APIs",
+      "GitHub Actions",
+      "Docker",
+      "Nginx",
+    ],
+    featured: true,
+    visible: true,
+    repo: "private",
+    caseStudy: {
+      tagline:
+        "Founder & Full-Stack Mobile Developer — prayer, Qur'an, and daily worship in one bilingual experience.",
+      sections: [
+        {
+          heading: "Overview",
+          body: [
+            "Designed and developed a bilingual Islamic mobile application that brings prayer tracking, Quran reading, Islamic education, and spiritual development into a unified experience. The application supports English and Arabic with responsive layouts, offline functionality, and personalized religious reminders.",
+          ],
+        },
+        {
+          heading: "Key Features & Engineering Achievements",
+          bullets: [
+            "Location-aware prayer calculation engine with automatic time-zone adjustments, GPS-based city detection, and Qibla direction.",
+            "Customizable Adhan notifications, personal audio imports, and individual prayer preferences.",
+            "Quran reading with English translations, Tafseer, audio recitations, and searchable Hadith collections.",
+            "Live television broadcasts from Makkah and Madinah embedded directly within the application.",
+            "Daily worship checklists, personalized goals, and spiritual progress tracking.",
+            "AES-encrypted local storage, secure data migration, and offline-first functionality.",
+            "Automated CI/CD workflows using GitHub Actions, supporting over 590 automated tests and cross-platform build validation.",
+            "Bilingual companion website with containerized deployment support.",
+          ],
+        },
+        {
+          heading: "Technology Stack",
+          bullets: [
+            "Mobile: Flutter, Dart (iOS & Android)",
+            "Backend & Data: Supabase, PostgreSQL, REST APIs",
+            "Infrastructure & DevOps: GitHub Actions, Docker, Nginx",
+          ],
+        },
+      ],
+      gallery: {
+        description:
+          "Selected screens from NOUR-Al-HAQ in English and Arabic.",
+        groups: [
+          {
+            title: "Overview",
+            items: [
+              {
+                src: "/images/nour-al-haq/01-feature-graphic-english.png",
+                alt: "NOUR-Al-HAQ feature graphic with phone showing prayer times on a dark green background",
+                caption: "NOUR-Al-HAQ — Light of Truth. Prayer, Qur'an, daily worship.",
+                width: 602,
+                height: 294,
+              },
+            ],
+          },
+          {
+            title: "iPhone — English",
+            description:
+              "Home, prayer times, Qur'an reading, daily goals, and duas & adhkar.",
+            items: [
+              {
+                src: "/images/nour-al-haq/02-iphone-home.png",
+                alt: "NOUR-Al-HAQ home screen showing Dhuhr countdown and today's prayer schedule",
+                caption: "Home — next-prayer countdown and today's prayer times with Hijri date",
+                width: 230,
+                height: 490,
+              },
+              {
+                src: "/images/nour-al-haq/03-iphone-prayer.png",
+                alt: "Prayer screen listing Fajr through Isha with next-prayer card",
+                caption: "Prayer times with location settings",
+                width: 230,
+                height: 490,
+              },
+              {
+                src: "/images/nour-al-haq/04-iphone-quran.png",
+                alt: "Qur'an surah list with search and continue-reading",
+                caption: "Browse the Qur'an by Surah, Juz, or Page",
+                width: 230,
+                height: 490,
+              },
+              {
+                src: "/images/nour-al-haq/05-iphone-quran-reader.png",
+                alt: "Al-Faatiha in Arabic with English translation",
+                caption: "Read with translation — Arabic and English together",
+                width: 242,
+                height: 490,
+              },
+              {
+                src: "/images/nour-al-haq/06-iphone-goals.png",
+                alt: "Daily goals checklist with progress card",
+                caption: "Daily goals for prayers and worship habits",
+                width: 242,
+                height: 490,
+              },
+              {
+                src: "/images/nour-al-haq/07-iphone-duas.png",
+                alt: "Duas and adhkar category grid",
+                caption: "Duas and adhkar for every part of the day",
+                width: 230,
+                height: 490,
+              },
+            ],
+          },
+          {
+            title: "Arabic — Right-to-Left",
+            description:
+              "The full interface in Arabic with right-to-left layout.",
+            items: [
+              {
+                src: "/images/nour-al-haq/08-iphone-home-arabic-rtl.png",
+                alt: "NOUR-Al-HAQ home screen in Arabic, right-to-left",
+                caption: "Full Arabic interface with right-to-left layout",
+                width: 224,
+                height: 454,
+              },
+            ],
+          },
+        ],
+      },
+    },
+  },
+  {
     slug: "joe-limo",
     name: "Joe Limo",
     category: "Transportation Technology Platform",
